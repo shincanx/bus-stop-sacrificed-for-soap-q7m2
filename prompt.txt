@@ -1,0 +1,1 @@
+Build a small program whose output is one sentence, spoken by the bus itself, excusing why it drove right past your stop. Funny, specific, everyday detail, one sentence only.
